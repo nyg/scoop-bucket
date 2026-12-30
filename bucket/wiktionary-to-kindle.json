@@ -1,12 +1,12 @@
 {
-  "version": "2.4.1",
+  "version": "2.5.0",
   "description": "Converts Wiktionary data into Kindle-compatible MOBI dictionaries.",
   "homepage": "https://github.com/nyg/wiktionary-to-kindle",
   "license": "BSD-3-Clause",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nyg/wiktionary-to-kindle/releases/download/v2.4.1/wiktionary-to-kindle-2.4.1-windows-x64-scoop.zip",
-      "hash": "sha256:bfdc7c5eb90459adc49c9050fbcddaac1974989a98452caf76c06e0d507563cf"
+      "url": "https://github.com/nyg/wiktionary-to-kindle/releases/download/v2.5.0/wiktionary-to-kindle-2.5.0-windows-x64-scoop.zip",
+      "hash": "sha256:bf55b2dfc10b6ec94bee86bbf10f96624a470b5f708858a21f227b72f8076c9f"
     }
   },
   "bin": [
